@@ -1,0 +1,5 @@
+.drag-active {
+    background-color: #f0f8ff; /* Light blue background when dragging */
+    border-color: #00bfff; /* Blue border to highlight the drop area */
+  }
+  
